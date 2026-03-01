@@ -1,0 +1,210 @@
+C:\Users\joshu\source\repos\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\joshu\source\repos\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\joshu\source\repos\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\MainWindow.g.cs
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\MainWindow.baml
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\joshu\source\repos\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\UIColors.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.g.cs
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\ButtonStyles.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_Content.g.cs
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CopyComplete
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.g.cs
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.g.cs
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.baml
+C:\Users\joshu\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\ButtonStyles.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\UIColors.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_Content.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.baml
+C:\Users\varga\Downloads\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CopyComplete
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\ButtonStyles.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\UIColors.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_Content.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\RegisterView.g.cs
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\RegisterView.baml
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\joshu\OneDrive\Documentos\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CopyComplete
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\ButtonStyles.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\Styles\UIColors.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\RegisterView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_Content.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\App.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\AerolineaView.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\HomeView.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\MainView.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\View\RegisterView.baml
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CopyComplete
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\danpo\OneDrive\Escritorio\Joshua 2.0\WPF-LoginForm\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\Styles\ButtonStyles.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\Styles\UIColors.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\AerolineaView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\HomeView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\MainView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\RegisterView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm_Content.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\App.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\AerolineaView.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\HomeView.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\MainView.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\RegisterView.baml
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CopyComplete
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\VueloDetailsWindow.g.cs
+C:\Users\danpo\OneDrive\Escritorio\Nueva carpeta\WPF-LoginForm\obj\Debug\View\VueloDetailsWindow.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe.config
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\bin\Debug\WPF-LoginForm.exe
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\bin\Debug\WPF-LoginForm.pdb
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.AssemblyReference.cache
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\Styles\ButtonStyles.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\Styles\UIColors.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\AerolineaView.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\AerolineaView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\HomeView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\LoginView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\MainView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\RegisterView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\VueloDetailsWindow.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\App.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm_Content.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.cache
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm_MarkupCompile.lref
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\App.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\HomeView.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\LoginView.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\MainView.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\RegisterView.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\VueloDetailsWindow.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.g.resources
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF_LoginForm.Properties.Resources.resources
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.GenerateResource.cache
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CoreCompileInputs.cache
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.csproj.CopyComplete
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.exe
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\WPF-LoginForm.pdb
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\PersonasView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\PersonasView.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\Paquetes.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\Paquetes.baml
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\FacturaView.g.cs
+C:\Users\danpo\OneDrive\Escritorio\WPF-LoginForm\obj\Debug\View\FacturaView.baml

@@ -1,0 +1,71 @@
+﻿<Window x:Class="WPF_LoginForm.View.VueloDetailsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_LoginForm.View"
+        mc:Ignorable="d"
+        Title="VueloDetailsWindow" Height="670" Width="910">
+    
+    <Window.Resources>
+        <LinearGradientBrush x:Key="FondoGradiente" StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="#462AD8" Offset="0.0" />
+            <GradientStop Color="#87CEEB" Offset="1.0" />
+        </LinearGradientBrush>
+    </Window.Resources>
+
+    <Grid Background="{StaticResource FondoGradiente}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Row="1" Margin="240,0,10,0" Grid.ColumnSpan="2" VerticalAlignment="Stretch">
+            <TextBlock x:Name="textID_Text" Text="{Binding VueloID}" FontSize="18"/>
+            <TextBlock x:Name="texto1_Text" Text="{Binding Aerolinea}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto2_Text" Text="{Binding HoraDespegue, StringFormat={}{0:hh:mm tt}}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto3_Text" Text="{Binding Duracion}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto4_Text" Text="{Binding Precio}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto5_Text" Text="{Binding Destino}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto6_Text" Text="{Binding NumeroEscalas}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto7_Text" Text="{Binding TipoViaje}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto8_Text" Text="{Binding FechaRegreso}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto9_Text" Text="{Binding HoraLlegada, StringFormat={}{0:hh:mm tt}}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto10_Text" Text="{Binding DiaVuelo}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto11_Text" Text="{Binding CantidadPasajeros}" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock x:Name="texto12_Text" Text="{Binding TipoAvion}" FontSize="18" Margin="0 20 0 0"/>
+        </StackPanel>
+
+
+
+        <TextBlock Text="Detalles del vuelo" FontSize="30" FontWeight="Bold" Margin="121,10,289,10" Grid.Column="1"/>
+        <StackPanel Grid.Row="1" Grid.Column="0" Margin="20,3,0,-11">
+            <TextBlock Text="ID del vuelo:" FontSize="18"/>
+            <TextBlock Text="Aerolínea:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Hora de despegue:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Duración:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Precio:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Destino:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Número de escalas:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Tipo de Viaje:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Fecha de Regreso:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Hora de llegada:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Día del Vuelo:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Cantidad de pasajeros:" FontSize="18" Margin="0 20 0 0"/>
+            <TextBlock Text="Tipo de Avion:" FontSize="18" Margin="0 20 0 0"/>
+
+        </StackPanel>
+        <ContentControl x:Name="contentArea" Grid.Row="1" Grid.ColumnSpan="2" Margin="240,0,10,0">
+            <Button x:Name="Btn_Reserva" Content="Reservar" HorizontalAlignment="Left" Margin="561,524,0,0" VerticalAlignment="Top" Click="Btn_Reserva_Click" RenderTransformOrigin="1.084,1.538"/>
+        </ContentControl>
+
+    </Grid>
+</Window>
+
+
+
+
+

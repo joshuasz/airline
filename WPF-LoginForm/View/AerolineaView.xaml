@@ -1,0 +1,100 @@
+﻿<UserControl x:Class="WPF_LoginForm.View.AerolineaView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d" 
+             d:DesignHeight="450"
+             d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <LinearGradientBrush x:Key="FondoGradiente" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#462AD8" Offset="0.0" />
+            <GradientStop Color="#87CEEB" Offset="1.0" />
+        </LinearGradientBrush>
+    </UserControl.Resources>
+
+    <Grid Background="{StaticResource FondoGradiente}">
+        <DataGrid x:Name="dataGridVuelos" 
+                  AutoGenerateColumns="False"
+                  Background="Transparent"
+                  RowBackground="Transparent"
+                  AlternatingRowBackground="Transparent"
+                  GridLinesVisibility="None"
+                  Foreground="White">
+
+            <DataGrid.Resources>
+                <Style TargetType="{x:Type DataGridColumnHeader}">
+                    <Setter Property="Background" Value="Transparent" />
+                    <Setter Property="Foreground" Value="White" />
+                    <Setter Property="FontSize" Value="14" />
+                    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                </Style>
+                <Style x:Key="CenterAlignedText" TargetType="TextBlock">
+                    <Setter Property="HorizontalAlignment" Value="Center"/>
+                </Style>
+                <Style TargetType="{x:Type DataGridCell}">
+                    <Setter Property="Margin" Value="10"/>
+                </Style>
+            </DataGrid.Resources>
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" 
+                                    Binding="{Binding VueloID}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Aerolinea" 
+                                    Binding="{Binding Aerolinea}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Duracion" 
+                                    Binding="{Binding Duracion}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Despegue" 
+                                    Binding="{Binding HoraDespegue, StringFormat='{}{0:hh:mm tt}'}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Precio" 
+                                    Binding="{Binding Precio, StringFormat='{}${0:N2}'}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Dia del Vuelo" 
+                                    Binding="{Binding DiaVuelo, StringFormat='{}{0:yyyy-MM-dd}'}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Destino" 
+                                    Binding="{Binding Destino}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+                <DataGridTextColumn Header="Numero de Escalas" 
+                                    Binding="{Binding NumeroEscalas}"
+                                    ElementStyle="{StaticResource CenterAlignedText}"/>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+        <Button x:Name="Boton_1" Content="Detalles" HorizontalAlignment="Left" Margin="729,29,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Click="Button_Click_1"/>
+        <Button Content="Detalles" HorizontalAlignment="Left" Margin="729,64,0,0" VerticalAlignment="Top"  RenderTransformOrigin="0.746,0.694" Click="Button_Click_2"/>
+        <Button Content="Detalles" HorizontalAlignment="Left" Margin="729,99,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.746,0.694" Click="Button_Click_3"/>
+        <Button Content="Detalles" HorizontalAlignment="Left" Margin="729,139,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.746,0.694" Click="Button_Click_4"/>
+        <Button Content="Detalles" HorizontalAlignment="Left" Margin="729,180,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.746,0.694" Click="Button_Click_5"/>
+        <Button Content="Detalles" HorizontalAlignment="Left" Margin="729,219,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.746,0.694" Click="Button_Click_6"/>
+    </Grid>
+</UserControl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
